@@ -1,0 +1,13 @@
+{
+  "wer": 0.6170285871357889,
+  "cer": 0.26876783907455787,
+  "loss": 1.1827651446773892,
+  "training_time_sec": 2686.57,
+  "parameter_count": 2209953,
+  "best_epoch": 50,
+  "target": "text",
+  "model": "lstm",
+  "checkpoint_selection": "validation WER + 0.25*CER",
+  "max_epochs": 60,
+  "early_stopping_patience": 8
+}

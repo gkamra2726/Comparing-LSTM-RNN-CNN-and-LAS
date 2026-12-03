@@ -1,0 +1,5 @@
+Target,Model,Loss,Parameters,Best epoch,Training time (s),WER (%),CER (%)
+text,RNN,1.2288,562593,52,2727.18,74.33,37.81
+text,LSTM,1.1828,2209953,50,2686.57,61.7,26.88
+text,CNN,1.2978,942561,51,8146.35,81.19,55.45
+text,LAS,1.1764,1843393,51,9501.71,74.82,49.27

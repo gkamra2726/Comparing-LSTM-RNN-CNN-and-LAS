@@ -1,0 +1,13 @@
+{
+  "wer": 0.7482133040131941,
+  "cer": 0.49274355528036606,
+  "loss": 1.176429316827229,
+  "training_time_sec": 9501.71,
+  "parameter_count": 1843393,
+  "best_epoch": 51,
+  "target": "text",
+  "model": "las",
+  "checkpoint_selection": "validation WER + 0.25*CER",
+  "max_epochs": 60,
+  "early_stopping_patience": 8
+}

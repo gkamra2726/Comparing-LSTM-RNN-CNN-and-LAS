@@ -1,0 +1,13 @@
+{
+  "wer": 0.8119158878504673,
+  "cer": 0.5544648655179184,
+  "loss": 1.2978288153807322,
+  "training_time_sec": 8146.35,
+  "parameter_count": 942561,
+  "best_epoch": 51,
+  "target": "text",
+  "model": "cnn",
+  "checkpoint_selection": "validation WER + 0.25*CER",
+  "max_epochs": 60,
+  "early_stopping_patience": 8
+}
